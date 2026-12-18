@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0e14">
+<meta name="description" content="ONYX — a premium business operating system template for ambitious teams.">
+<title>ONYX — Business Operating System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-symbol">O</span><span>ONYX<span class="gold">.</span><small>BUSINESS OS</small></span></a>
+    <div class="workspace"><div class="workspace-icon">N</div><div><b>Northstar Studio</b><small>Free workspace</small></div><span class="chevron">⌄</span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span> Overview <kbd>⌘ 1</kbd></button>
+      <button class="nav-item" data-view="projects"><span class="nav-icon">▦</span> Projects <span class="nav-count">8</span></button>
+      <button class="nav-item" data-view="tasks"><span class="nav-icon">☷</span> Tasks <span class="nav-count">12</span></button>
+      <button class="nav-item" data-view="clients"><span class="nav-icon">♙</span> Clients</button>
+      <button class="nav-item" data-view="finance"><span class="nav-icon">◈</span> Finance</button>
+    </nav>
+    <div class="nav-label space-label">MANAGE</div>
+    <nav class="side-nav">
+      <button class="nav-item" data-view="calendar"><span class="nav-icon">▦</span> Calendar</button>
+      <button class="nav-item" data-view="reports"><span class="nav-icon">⌁</span> Reports</button>
+      <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span> Settings</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="upgrade-card"><div class="upgrade-icon">✦</div><b>Make room for more.</b><p>Unlock the full potential of your workspace.</p><button id="upgradeBtn">Explore Pro <span>↗</span></button></div>
+      <div class="profile"><div class="avatar avatar-purple">JD</div><div><b>Jordan Davis</b><small>Workspace owner</small></div><button class="more-btn" aria-label="More options">···</button></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+      <div class="breadcrumbs"><span>Workspace</span><i>/</i><b id="crumb">Overview</b></div>
+      <div class="top-actions">
+        <button class="icon-btn command-trigger" id="commandTrigger" title="Search (Ctrl/⌘ K)">⌕ <span>Search</span><kbd>⌘ K</kbd></button>
+        <button class="icon-btn bell" id="bellBtn" aria-label="Notifications">♧<i></i></button>
+        <div class="avatar avatar-purple small-avatar">JD</div>
+      </div>
+    </header>
+
+    <section class="view active-view" id="overviewView">
+      <div class="welcome-row"><div><div class="overline"><span class="live-dot"></span> MONDAY, OCTOBER 19, 2026</div><h1>Good morning, Jordan <span class="wave">✳</span></h1><p class="subhead">Here’s what’s happening across your workspace today.</p></div><div class="welcome-actions"><button class="btn btn-secondary" id="exportBtn">↓ <span>Export report</span></button><button class="btn btn-primary" id="newTaskBtn">＋ <span>New task</span></button></div></div>
+      <div class="metric-grid">
+        <article class="metric-card"><div class="metric-top"><span>Total revenue</span><span class="metric-icon mint">$</span></div><div class="metric-value">$48,290<span class="trend up">↗ 12.8%</span></div><div class="metric-foot">Compared to $42,820 last month</div><div class="spark spark-one"><svg viewBox="0 0 180 40"><path d="M0 31 C18 27 20 34 37 22 S59 28 74 17 S94 21 110 12 S130 18 145 7 S164 13 180 2" /></svg></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Active projects</span><span class="metric-icon violet">▦</span></div><div class="metric-value">24<span class="trend up">↗ 4.2%</span></div><div class="metric-foot">6 projects due this week</div><div class="mini-bars"><i style="height:35%"></i><i style="height:50%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:57%"></i><i style="height:88%"></i><i style="height:68%"></i><i style="height:100%"></i></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Tasks completed</span><span class="metric-icon amber">✓</span></div><div class="metric-value">86.4%<span class="trend up">↗ 8.1%</span></div><div class="metric-foot">216 of 250 tasks completed</div><div class="progress-track"><span style="width:86.4%"></span></div></article>
+        <article class="metric-card"><div class="metric-top"><span>New clients</span><span class="metric-icon blue">♙</span></div><div class="metric-value">18<span class="trend down">↘ 2.4%</span></div><div class="metric-foot">4 added in the last 7 days</div><div class="client-stack"><span>AM</span><span>SK</span><span>RL</span><span>+15</span></div></article>
+      </div>
+
+      <div class="content-grid">
+        <article class="panel revenue-panel"><div class="panel-heading"><div><h2>Revenue overview</h2><p>Track your business performance over time.</p></div><select id="chartRange" aria-label="Chart range"><option>Last 7 months</option><option>Last 30 days</option><option>This year</option></select></div>
+          <div class="chart-legend"><span><i class="legend-dot gold-dot"></i> Revenue</span><span><i class="legend-dot gray-dot"></i> Expenses</span><b>USD ($)</b></div>
+          <div class="chart-wrap"><div class="y-labels"><span>10k</span><span>7.5k</span><span>5k</span><span>2.5k</span><span>0</span></div><svg class="revenue-chart" viewBox="0 0 700 220" preserveAspectRatio="none" role="img" aria-label="Revenue and expenses chart"><defs><linearGradient id="goldFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d8b778" stop-opacity=".23"/><stop offset="1" stop-color="#d8b778" stop-opacity="0"/></linearGradient></defs><g class="grid-lines"><path d="M0 12H700 M0 60H700 M0 108H700 M0 156H700 M0 204H700"/></g><path class="area" d="M0 166 C45 150 55 158 100 130 S160 145 200 112 S265 123 300 91 S360 104 400 76 S460 91 500 57 S565 74 600 40 S660 55 700 20 V204 H0Z"/><path class="line revenue-line" d="M0 166 C45 150 55 158 100 130 S160 145 200 112 S265 123 300 91 S360 104 400 76 S460 91 500 57 S565 74 600 40 S660 55 700 20"/><path class="line expense-line" d="M0 187 C50 178 55 181 100 169 S155 174 200 158 S260 166 300 145 S355 154 400 137 S455 147 500 124 S555 139 600 111 S660 121 700 96"/><circle cx="600" cy="40" r="4" class="chart-point"/></svg></div><div class="x-labels"><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span></div>
+        </article>
+        <article class="panel activity-panel"><div class="panel-heading"><div><h2>Recent activity</h2><p>Latest updates from your team.</p></div><button class="quiet-btn" id="activityMore">View all ↗</button></div><div class="activity-list">
+          <div class="activity"><div class="activity-avatar av-green">AM</div><div><b>Alex Morgan</b><p>completed <strong>Homepage redesign</strong></p><small>12 minutes ago</small></div><span class="activity-check">✓</span></div>
+          <div class="activity"><div class="activity-avatar av-orange">SK</div><div><b>Sam Kim</b><p>added a new comment in <strong>Atlas project</strong></p><small>48 minutes ago</small></div><span class="activity-comment">···</span></div>
+          <div class="activity"><div class="activity-avatar av-blue">RL</div><div><b>Riley Lee</b><p>sent invoice <strong>#INV-0248</strong></p><small>2 hours ago</small></div><span class="activity-invoice">$2,400</span></div>
+          <div class="activity"><div class="activity-avatar av-pink">JC</div><div><b>Jamie Chen</b><p>joined <strong>Northstar Studio</strong></p><small>Yesterday</small></div><span class="activity-check">＋</span></div>
+        </div></article>
+      </div>
+
+      <div class="content-grid lower-grid">
+        <article class="panel tasks-panel"><div class="panel-heading"><div><h2>My tasks</h2><p>Your priorities for today.</p></div><button class="quiet-btn" data-goto="tasks">See all →</button></div><div class="task-list" id="taskList">
+          <label class="task-row"><input type="checkbox"><span class="fake-check"></span><span class="task-copy"><b>Finalize landing page copy</b><small>Website redesign <i class="priority high">High</i></small></span><span class="task-date">Today</span></label>
+          <label class="task-row"><input type="checkbox"><span class="fake-check"></span><span class="task-copy"><b>Review Q4 marketing assets</b><small>Marketing <i class="priority medium">Medium</i></small></span><span class="task-date">Today</span></label>
+          <label class="task-row"><input type="checkbox"><span class="fake-check"></span><span class="task-copy"><b>Send proposal to Meridian</b><small>Sales <i class="priority low">Low</i></small></span><span class="task-date">Tomorrow</span></label>
+          <label class="task-row"><input type="checkbox"><span class="fake-check"></span><span class="task-copy"><b>Prepare sprint planning</b><small>Product <i class="priority medium">Medium</i></small></span><span class="task-date">Oct 22</span></label>
+        </div></article>
+        <article class="panel projects-panel"><div class="panel-heading"><div><h2>Projects at a glance</h2><p>Keep an eye on what’s moving.</p></div><button class="quiet-btn" data-goto="projects">All projects →</button></div><div class="project-list">
+          <div class="project-row"><div class="project-logo logo-violet">A</div><div class="project-detail"><b>Atlas rebrand</b><small>Design · 8 tasks</small><div class="project-progress"><span style="width:78%"></span></div></div><strong>78%</strong></div>
+          <div class="project-row"><div class="project-logo logo-orange">M</div><div class="project-detail"><b>Meridian website</b><small>Development · 12 tasks</small><div class="project-progress"><span style="width:54%"></span></div></div><strong>54%</strong></div>
+          <div class="project-row"><div class="project-logo logo-green">F</div><div class="project-detail"><b>Finch mobile app</b><small>Product · 16 tasks</small><div class="project-progress"><span style="width:32%"></span></div></div><strong>32%</strong></div>
+        </div></article>
+      </div>
+      <footer class="app-footer"><span>© 2026 ONYX Studio</span><span>Built for clarity. Designed for momentum.</span><span><i class="live-dot"></i> All systems operational</span></footer>
+    </section>
+
+    <section class="view secondary-view" id="genericView"><div class="generic-head"><div class="overline"><span class="live-dot"></span> NORTHSTAR WORKSPACE</div><h1 id="genericTitle">Projects</h1><p id="genericDesc">Everything your team is building, in one place.</p><div class="generic-actions"><button class="btn btn-secondary" id="genericFilter">☷ Filters</button><button class="btn btn-primary" id="genericAdd">＋ <span id="genericAddText">New project</span></button></div></div><div class="panel generic-panel" id="genericContent"></div></section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="taskModal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="overline">WORKSPACE / TASKS</div><h2 id="modalTitle">Create a new task</h2><p>Add a task to keep your momentum going.</p><form id="taskForm"><label>Task name<input id="taskName" required maxlength="90" placeholder="e.g. Prepare project proposal"></label><div class="form-row"><label>Project<select id="taskProject"><option>Website redesign</option><option>Atlas rebrand</option><option>Marketing</option><option>Product</option></select></label><label>Priority<select id="taskPriority"><option>Medium</option><option>High</option><option>Low</option></select></label></div><div class="modal-actions"><button type="button" class="btn btn-secondary" id="cancelModal">Cancel</button><button type="submit" class="btn btn-primary">Create task ↗</button></div></form></div></div>
+<div class="command-backdrop" id="commandBackdrop"><div class="command-box"><div class="command-input">⌕ <input id="commandInput" placeholder="Search pages, projects, actions..." autocomplete="off"><kbd>ESC</kbd></div><div class="command-label">QUICK NAVIGATION</div><div id="commandResults"><button data-command="overview">◫　Go to Overview <kbd>↵</kbd></button><button data-command="projects">▦　Open Projects</button><button data-command="tasks">☷　Open Tasks</button><button data-command="clients">♙　Open Clients</button><button data-command="finance">◈　Open Finance</button></div><div class="command-hint">Use ↑ ↓ to navigate · Enter to select</div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
